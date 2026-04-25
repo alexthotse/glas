@@ -1,0 +1,17 @@
+name = "glas_desktop"
+version = "0.1.0"
+description = "Lustre-based web frontend for Glas Desktop"
+target = "javascript"
+licences = ["Apache-2.0"]
+
+dependencies = [
+  { name = "lustre", version = ">= 4.0.0 and < 5.0.0" },
+  { name = "gleam_json", version = ">= 1.0.0 and < 2.0.0" },
+]
+
+dev-dependencies = [
+  { name = "gleeunit", version = ">= 1.0.0 and < 2.0.0" },
+]
+
+[javascript]
+typescript_type_definitions = true

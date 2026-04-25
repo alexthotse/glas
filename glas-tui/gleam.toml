@@ -1,0 +1,12 @@
+name = "glas-tui"
+version = "0.1.0"
+description = "Terminal interface for Glas using Shore TUI framework"
+licences = ["Apache-2.0"]
+dependencies = [
+  { name = "shore", version = ">= 0.5.0 and < 1.0.0" },
+  { name = "gleam_json", version = ">= 1.0.0 and < 2.0.0" },
+  { name = "glas-core", path = "../glas-core" },
+]
+dev-dependencies = [
+  { name = "gleeunit", version = ">= 1.0.0 and < 2.0.0" },
+]

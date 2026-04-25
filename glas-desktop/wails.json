@@ -1,0 +1,12 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "Glas Desktop",
+  "outputfilename": "glas-desktop",
+  "frontend:install": "cd frontend && gleam build javascript",
+  "frontend:build": "cd frontend && gleam build javascript --target javascript",
+  "frontend:dev:watcher": "cd frontend && gleam build javascript --watch",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "Glas Contributors"
+  }
+}

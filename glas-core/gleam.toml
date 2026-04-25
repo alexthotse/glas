@@ -1,0 +1,12 @@
+name = "glas-core"
+version = "0.1.0"
+description = "Core engine for Glas AI coding assistant"
+licences = ["Apache-2.0"]
+dependencies = [
+  { name = "gleam_json", version = ">= 1.0.0 and < 2.0.0" },
+  { name = "gleam_otp", version = ">= 0.10.0 and < 1.0.0" },
+  { name = "simplifile", version = ">= 1.7.0 and < 2.0.0" },
+]
+dev-dependencies = [
+  { name = "gleeunit", version = ">= 1.0.0 and < 2.0.0" },
+]

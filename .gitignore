@@ -1,0 +1,29 @@
+# Gleam
+.gleam/
+build/
+
+# Erlang
+erl_crash.dump
+
+# Wails / Desktop
+glas-desktop/frontend/dist/
+glas-desktop/build/
+glas-desktop/bin/
+
+# Go
+glas-desktop/vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
